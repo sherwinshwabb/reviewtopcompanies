@@ -19,7 +19,7 @@ const serif = Source_Serif_4({
   weight: ["400", "500", "600", "700"],
   style: ["normal", "italic"],
 });
-const gtmIds = ["GTM-K3X7CB5X", "GTM-PVVT547G", "GTM-MNFC339G"];
+const gtmIds = ["GTM-K3X7CB5X", "GTM-PVVT547G", "GTM-MNFC339G", "GTM-KLHWQ3ZC"];
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
