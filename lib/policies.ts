@@ -71,11 +71,11 @@ export const policies: Record<
       },
       {
         title: "Cookies, measurement, and advertising",
-        body: "We load measurement and advertising tags through Google Tag Manager. Measurement cookies (for example, Google Analytics) tell us how pages are used. Advertising cookies and pixels let ad platforms record that a visit came from an ad, measure campaigns, and show ads on other sites; under some US state laws this counts as selling or sharing personal information. Visitors in the EEA, the UK, and Switzerland get only essential cookies unless they opt in. Everywhere else these tools run by default and you can opt out at any time on the Your Privacy Choices page, linked at the bottom of every page. We honor the Global Privacy Control signal as an opt-out of selling and sharing. Your choice is recorded in this browser with the date and the version of this notice, and we ask again when the notice changes. Our hosting provider also keeps standard server logs.",
+        body: "We load measurement and advertising tags through Google Tag Manager. Measurement cookies (for example, Google Analytics) tell us how pages are used. Advertising cookies and pixels let ad platforms record that a visit came from an ad, measure campaigns, and show ads on other sites. Visitors in the EEA, the UK, and Switzerland get only essential cookies unless they opt in. Everywhere else these tools run by default and you can switch them off at any time on the Your Privacy Choices page, linked at the bottom of every page. If your browser sends a Global Privacy Control signal, we switch advertising cookies off automatically. Your choice is recorded in this browser with the date and the version of this notice, and we ask again when the notice changes. Our hosting provider also keeps standard server logs.",
       },
       {
         title: "Your rights",
-        body: "Depending on where you live, you may have the right to know what personal information we hold about you, to get a copy, to correct or delete it, and to opt out of its sale or sharing or of targeted advertising. We won't treat you differently for using these rights. Use the contact page to make a request; we may need to confirm it's you before acting on it.",
+        body: "Depending on where you live, you may have the right to know what personal information we hold about you, to get a copy, to correct or delete it, and to opt out of targeted advertising. We won't treat you differently for using these rights. Use the contact page to make a request; we may need to confirm it's you before acting on it.",
       },
       {
         title: "Still to be completed",
@@ -131,7 +131,7 @@ export const policies: Record<
     title: "Your settings for this browser.",
     eyebrow: "PRIVACY CHOICES",
     intro:
-      "Switch measurement and advertising cookies on or off, or opt out of the sale or sharing of your personal information. Reviews and comparisons work the same either way.",
+      "Switch measurement and advertising cookies on or off. Reviews and comparisons work the same either way.",
     sections: [],
   },
   contact: {

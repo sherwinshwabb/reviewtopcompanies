@@ -136,11 +136,10 @@ function CookieNotice() {
           ) : (
             <p>
               We and our advertising partners use cookies, pixels, and similar
-              tools here to count visits and to show and measure ads. Some US
-              state laws call that &ldquo;selling&rdquo; or
-              &ldquo;sharing&rdquo; personal information. You can opt out now,
-              or later from <em>Your Privacy Choices</em> at the bottom of any
-              page. <Link href="/privacy">Privacy notice</Link>
+              tools to count visits and to show and measure ads. Switch them off
+              any time under <em>Choose cookies</em>, or later from{" "}
+              <em>Your Privacy Choices</em> at the bottom of any page.{" "}
+              <Link href="/privacy">Privacy notice</Link>
             </p>
           )}
           {gpc && (
@@ -193,26 +192,13 @@ function CookieNotice() {
                 className={styles.primary}
                 onClick={() => save(current, "banner")}
               >
-                OK
-              </button>
-              <button
-                type="button"
-                className={styles.secondary}
-                disabled={current.doNotSellOrShare}
-                onClick={() =>
-                  save(
-                    { ...current, advertising: false, doNotSellOrShare: true },
-                    "banner",
-                  )
-                }
-              >
-                Do Not Sell or Share My Personal Information
+                Accept cookies
               </button>
             </>
           )}
           <button
             type="button"
-            className={styles.textAction}
+            className={styles.tertiary}
             onClick={openSettings}
           >
             Choose cookies
@@ -322,7 +308,7 @@ export function PrivacyChoicesForm({
   const choice = draft ?? current;
 
   function commit(next: TrackingChoice, message: string) {
-    save(next, source);
+    save({ ...next, doNotSellOrShare: gpc }, source);
     setDraft(null);
     setStatus(message);
     onDone?.();
@@ -343,7 +329,7 @@ export function PrivacyChoicesForm({
       key: "advertising",
       title: "Advertising",
       body: "Lets advertising platforms see that a visit came from one of their ads, measure how campaigns perform, and use your visit to show you ads on other sites.",
-      locked: choice.doNotSellOrShare,
+      locked: gpc,
     },
   ];
 
@@ -352,7 +338,7 @@ export function PrivacyChoicesForm({
       <p className={styles.formIntro}>
         {model === "ask-first"
           ? "Optional cookies are off unless you switch them on. Change your mind any time; your choice applies to this browser."
-          : "Measurement and advertising are on by default. Switch off anything you don't want, or opt out of the sale or sharing of your information. Your choice applies to this browser."}
+          : "Measurement and advertising are on by default. Switch off anything you don't want; your choice applies to this browser."}
       </p>
 
       <ul className={styles.rows}>
@@ -374,7 +360,8 @@ export function PrivacyChoicesForm({
               <p>{row.body}</p>
               {row.locked && (
                 <p className={styles.signal}>
-                  Off because you opted out of selling or sharing.
+                  Off because your browser sends a Global Privacy Control
+                  signal.
                 </p>
               )}
             </div>
@@ -389,36 +376,6 @@ export function PrivacyChoicesForm({
             />
           </li>
         ))}
-        <li className={`${styles.row} ${styles.rowOptOut}`}>
-          <div>
-            <strong>Do Not Sell or Share My Personal Information</strong>
-            <p>
-              Stops us from making data about your visit available to
-              advertising partners for cross-context behavioral advertising.
-              Turning this on also turns Advertising off.
-            </p>
-            {gpc && (
-              <p className={styles.signal}>
-                On automatically: your browser sends a Global Privacy Control
-                signal.
-              </p>
-            )}
-          </div>
-          <Switch
-            label="Do Not Sell or Share My Personal Information"
-            on={choice.doNotSellOrShare}
-            disabled={!ready || gpc}
-            onToggle={() => {
-              setStatus("");
-              const doNotSellOrShare = !choice.doNotSellOrShare;
-              setDraft({
-                ...choice,
-                doNotSellOrShare,
-                advertising: doNotSellOrShare ? false : choice.advertising,
-              });
-            }}
-          />
-        </li>
       </ul>
 
       <div className={styles.formActions}>
