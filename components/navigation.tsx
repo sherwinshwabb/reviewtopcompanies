@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { primaryCategories } from "@/lib/primary-categories";
 import { siteName } from "@/lib/site";
 import { Brand, Icon } from "./icons";
+import { PrivacyChoicesLink } from "./privacy-consent";
 import "./gold-match-chrome.css";
 const LP_LABELS: Record<string, string> = {
   "/gold/match": "Gold IRA Match Tool",
@@ -163,7 +164,7 @@ export function Footer() {
               <Link href="/privacy">Privacy</Link>
               <Link href="/terms">Terms</Link>
               <Link href="/advertising-disclosure">Advertising disclosure</Link>
-              <Link href="/privacy-choices">Privacy choices</Link>
+              <PrivacyChoicesLink />
             </div>
             <span className="footer-signoff">Read the fine print.</span>
           </div>
@@ -213,7 +214,7 @@ export function Footer() {
             <Link href="/privacy">Privacy</Link>
             <Link href="/terms">Terms</Link>
             <Link href="/advertising-disclosure">Advertising disclosure</Link>
-            <Link href="/privacy-choices">Privacy choices</Link>
+            <PrivacyChoicesLink />
           </div>
           <span className="footer-signoff">Read the fine print.</span>
         </div>

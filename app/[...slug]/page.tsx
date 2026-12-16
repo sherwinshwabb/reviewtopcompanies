@@ -14,7 +14,8 @@ import {
 } from "@/components/pages";
 import { CompanyDirectory, GuideDirectory } from "@/components/discovery";
 import { Breadcrumb } from "@/components/ui";
-import { PrivacyPreferences, MessageDraft } from "@/components/preferences";
+import { MessageDraft } from "@/components/preferences";
+import { PrivacyChoicesForm } from "@/components/privacy-consent";
 export function generateStaticParams() {
   return contentPaths.map((path) => ({ slug: path.slice(1).split("/") }));
 }
@@ -136,7 +137,7 @@ export default async function ContentPage({
               <p>{s.body}</p>
             </section>
           ))}
-          {slug[0] === "privacy-choices" && <PrivacyPreferences />}
+          {slug[0] === "privacy-choices" && <PrivacyChoicesForm />}
           {["contact", "corrections", "advertise"].includes(slug[0]) && (
             <MessageDraft correction={slug[0] === "corrections"} />
           )}

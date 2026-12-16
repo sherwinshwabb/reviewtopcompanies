@@ -3,6 +3,8 @@ import { Inter, Source_Serif_4 } from "next/font/google";
 import Script from "next/script";
 import { Header, Footer } from "@/components/navigation";
 import { ComparisonProvider } from "@/components/comparison-context";
+import { PrivacyConsentProvider } from "@/components/privacy-consent";
+import { consentBootstrapScript } from "@/lib/privacy-consent";
 import "./globals.css";
 import { StructuredData } from "@/components/structured-data";
 import { siteName, siteOrigin, siteTagline } from "@/lib/site";
@@ -107,11 +109,17 @@ export default function RootLayout({
         <a className="skip-link" href="#main-content">
           Skip to content
         </a>
-        <ComparisonProvider>
-          <Header />
-          {children}
-          <Footer />
-        </ComparisonProvider>
+        <PrivacyConsentProvider>
+          <ComparisonProvider>
+            <Header />
+            {children}
+            <Footer />
+          </ComparisonProvider>
+        </PrivacyConsentProvider>
+        {/* Consent Mode defaults: must run before any GTM container loads. */}
+        <Script id="tpp-consent-defaults" strategy="beforeInteractive">
+          {consentBootstrapScript}
+        </Script>
         <Script id="gtm-init">
           {`window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}

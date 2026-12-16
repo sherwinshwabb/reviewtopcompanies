@@ -59,19 +59,23 @@ export const policies: Record<
     sections: [
       {
         title: "What lives in your browser",
-        body: "Your comparison shortlist and your analytics preference are saved in your browser's local storage so they're still there when you come back. That isn't an account and it never leaves your device. Clear the shortlist on the compare page or wipe site data in your browser settings.",
+        body: "Your comparison shortlist and your cookie choices are saved in your browser's local storage so they're still there when you come back. That isn't an account. Clear the shortlist on the compare page, or wipe site data in your browser settings to remove both.",
       },
       {
-        title: "Contact and correction forms",
-        body: "The contact and correction tools build a message in your browser for you to copy or download. Nothing you type is sent to our servers, and we don't keep your name, email address, or message.",
+        title: "Forms",
+        body: "The contact and correction tools build a message in your browser for you to copy or download; nothing you type there is sent to us. Quiz and request forms that ask for your name, email, or phone number do send those details, along with your answers, so the company you asked to hear from can contact you. The form tells you this before you submit it.",
       },
       {
         title: "Links to companies",
-        body: "Clicking a company link takes you to that company's website, where its own privacy policy applies. We don't pass anything you typed here to them.",
+        body: "Clicking a company link takes you to that company's website, where its own privacy policy applies.",
       },
       {
-        title: "Analytics and tracking",
-        body: "No ad pixels and no third-party analytics are installed. Your choice on the privacy choices page is stored locally, and we honor the Global Privacy Control signal from your browser. Our hosting provider may keep standard server logs.",
+        title: "Cookies, measurement, and advertising",
+        body: "We load measurement and advertising tags through Google Tag Manager. Measurement cookies (for example, Google Analytics) tell us how pages are used. Advertising cookies and pixels let ad platforms record that a visit came from an ad, measure campaigns, and show ads on other sites; under some US state laws this counts as selling or sharing personal information. Visitors in the EEA, the UK, and Switzerland get only essential cookies unless they opt in. Everywhere else these tools run by default and you can opt out at any time on the Your Privacy Choices page, linked at the bottom of every page. We honor the Global Privacy Control signal as an opt-out of selling and sharing. Your choice is recorded in this browser with the date and the version of this notice, and we ask again when the notice changes. Our hosting provider also keeps standard server logs.",
+      },
+      {
+        title: "Your rights",
+        body: "Depending on where you live, you may have the right to know what personal information we hold about you, to get a copy, to correct or delete it, and to opt out of its sale or sharing or of targeted advertising. We won't treat you differently for using these rights. Use the contact page to make a request; we may need to confirm it's you before acting on it.",
       },
       {
         title: "Still to be completed",
@@ -127,7 +131,7 @@ export const policies: Record<
     title: "Your settings for this browser.",
     eyebrow: "PRIVACY CHOICES",
     intro:
-      "Turn optional settings on or off here. Comparisons and reviews work the same either way.",
+      "Switch measurement and advertising cookies on or off, or opt out of the sale or sharing of your personal information. Reviews and comparisons work the same either way.",
     sections: [],
   },
   contact: {
