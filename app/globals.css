@@ -5827,3 +5827,7 @@ body {
     white-space: nowrap;
   }
 }
+.mortgage-hero-cta {
+  margin-top: 22px;
+  gap: 8px;
+}

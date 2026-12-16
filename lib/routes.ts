@@ -13,4 +13,5 @@ export const aliases: Record<string, string> = {
   "/investing": "/investing/best-investment-companies",
   "/gold-ira-match": "/gold/match",
   "/gold-buyback-review": "/gold/buyback",
+  "/mortgage-match": "/mortgages/match",
 };

@@ -131,6 +131,12 @@ export function CategoryPage({ category: c }: { category: Category }) {
               </dd>
             </div>
           </dl>
+          {c.id === "mortgages" && (
+            <Link href="/mortgages/match" className="button mortgage-hero-cta">
+              Find my best-fit lender in 60 seconds{" "}
+              <Icon name="arrow" size={17} />
+            </Link>
+          )}
           {c.id === "gold" && (
             <div className="gold-hero-benefits">
               <div className="gold-hero-actions">

@@ -10,6 +10,7 @@ import "./gold-match-chrome.css";
 const LP_LABELS: Record<string, string> = {
   "/gold/match": "Gold IRA Match Tool",
   "/gold/buyback": "Free Buyback Review",
+  "/mortgages/match": "Mortgage Match",
 };
 const LP_ROUTES = new Set(Object.keys(LP_LABELS));
 
@@ -151,12 +152,22 @@ export function Footer() {
         <div className="container">
           <div className="footer-lp-note">
             <Brand light />
-            <p>
-              Advertising disclosure: {siteName} may be compensated by gold
-              companies featured on this page, which can influence order and
-              presentation. Always review written dealer, custodian, and buyback
-              terms before funding an account.
-            </p>
+            {pathname === "/mortgages/match" ? (
+              <p>
+                Advertising disclosure: {siteName} is not a lender and does not
+                make credit decisions. We may be compensated by mortgage
+                partners we connect you with. Rates, terms, and eligibility are
+                set by each lender. Compare written Loan Estimates before you
+                commit.
+              </p>
+            ) : (
+              <p>
+                Advertising disclosure: {siteName} may be compensated by gold
+                companies featured on this page, which can influence order and
+                presentation. Always review written dealer, custodian, and
+                buyback terms before funding an account.
+              </p>
+            )}
           </div>
           <div className="footer-bottom">
             <span>© 2026 {siteName}</span>
