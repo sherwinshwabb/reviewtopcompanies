@@ -377,7 +377,7 @@ test("the paid gold listing carries one Sponsored line on its category card and 
     for (const p of providers.filter((x) => x.category === category.id)) {
       const rel =
         p.id === "citadel-gold"
-          ? 'rel="noopener noreferrer sponsored"'
+          ? 'rel="noopener sponsored"'
           : 'rel="noopener noreferrer nofollow"';
       expect(html, `${category.path} ${p.name}`).toContain(
         `href="${p.domain}" target="_blank" ${rel}`,

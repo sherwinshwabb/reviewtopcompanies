@@ -920,7 +920,7 @@ export function reviewArticleSchema(p: Provider, c: Category): Json {
     publisher: { "@id": organizationId() },
     datePublished: publishedOn,
     dateModified: reviewedOn,
-    about: { "@type": "Organization", name: p.name, url: p.domain },
+    about: { "@type": "Organization", name: p.name, url: new URL(p.domain).origin },
   };
 }
 

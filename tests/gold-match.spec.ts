@@ -199,7 +199,7 @@ test("interactive quiz completes 5-question IRA flow, preserves UTMs, and displa
   const citadelVisit = page.getByRole("link", { name: /Visit Citadel Gold/ });
   await expect(citadelVisit).toHaveAttribute(
     "rel",
-    "noopener noreferrer sponsored",
+    "noopener sponsored",
   );
   await expect(
     page.locator('a.sponsored-tag[href="/advertising-disclosure"]'),

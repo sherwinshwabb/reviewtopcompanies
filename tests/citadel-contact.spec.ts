@@ -57,10 +57,10 @@ test("mobile footer loads immediately, then the #1 placement opens contact once 
   await expect(page.locator("body")).toHaveCSS("overflow", "hidden");
   await expect(
     contact(page).getByRole("link", { name: "Learn more" }),
-  ).toHaveAttribute("href", "https://www.citadelgold.com/gold-ira/");
+  ).toHaveAttribute("href", "https://www.citadelgold.com/top-provider-picks/?utm_source=reviewtopcompanies&utm_medium=referral&utm_campaign=top-provider-picks");
   await expect(
     contact(page).getByRole("link", { name: "Learn more" }),
-  ).toHaveAttribute("rel", "noopener noreferrer sponsored");
+  ).toHaveAttribute("rel", "noopener sponsored");
   await expect(
     contact(page).getByRole("img", {
       name: "American Gold Eagle coin against deep green velvet",

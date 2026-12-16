@@ -1,7 +1,8 @@
 /**
  * Paid placement. The listing carries one "Sponsored" line on its category
  * card, linking to /advertising-disclosure. Contact promotions also disclose
- * the paid placement, and outbound links carry rel="sponsored".
+ * the paid placement, and outbound links carry rel="sponsored". Paid links
+ * keep the referrer and carry UTMs so Citadel's CRM can attribute the lead.
  */
 export const goldPaidPlacement = {
   providerId: "citadel-gold",
@@ -12,5 +13,5 @@ export const isPaidPlacement = (providerId: string) =>
 /** Paid placements are marked sponsored; other commercial links are nofollow. */
 export const outboundRel = (providerId: string) =>
   isPaidPlacement(providerId)
-    ? "noopener noreferrer sponsored"
+    ? "noopener sponsored"
     : "noopener noreferrer nofollow";

@@ -702,7 +702,7 @@ export function GuidePage({ guide: g }: { guide: Guide }) {
             <ul>
               {g.sources.map((s) => (
                 <li key={s.url}>
-                  <a href={s.url} target="_blank" rel="noopener noreferrer">
+                  <a href={s.url} target="_blank" rel={s.url.includes("citadelgold.com") ? "noopener sponsored" : "noopener noreferrer"}>
                     {s.label}
                     <Icon name="external" size={12} />
                   </a>

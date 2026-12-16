@@ -42,7 +42,7 @@ export const guides: Guide[] = [
       },
       {
         label: "Citadel Gold",
-        url: "https://www.citadelgold.com/top-provider-picks",
+        url: "https://www.citadelgold.com/top-provider-picks/?utm_source=reviewtopcompanies&utm_medium=referral&utm_campaign=top-provider-picks",
       },
     ],
   },
