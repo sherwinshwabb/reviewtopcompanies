@@ -442,7 +442,7 @@ const catalog: Provider[] = [
     "citadel-gold",
     "Citadel Gold",
     "gold",
-    "https://www.citadelgold.com/gold-ira/",
+    "https://www.citadelgold.com/top-provider-picks",
     "Gold IRA",
     "A walked-through gold IRA setup",
     "Citadel Gold sells physical gold and silver and helps customers open and fund a precious metals IRA. The company lays out its process in four steps: a consultation, funding the account, choosing the metals, and shipping them to a depository.",

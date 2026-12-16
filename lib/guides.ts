@@ -41,8 +41,8 @@ export const guides: Guide[] = [
         url: "https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/CustomerAdvisory_Gold.html",
       },
       {
-        label: "Citadel Gold: account and fee information",
-        url: "https://www.citadelgold.com/gold-ira/",
+        label: "Citadel Gold",
+        url: "https://www.citadelgold.com/top-provider-picks",
       },
     ],
   },
